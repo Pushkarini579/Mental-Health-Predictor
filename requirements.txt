@@ -1,6 +1,6 @@
 fastapi
 uvicorn
-pydanti
+pydantic
 joblib
 pandas
 scikit-learn
