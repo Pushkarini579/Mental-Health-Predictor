@@ -6,8 +6,7 @@ A full-stack machine learning web application that predicts a student's **Mental
 
 ## Live Deployment
 
-- **Frontend App:** [Mental Health Signal — Student Wellness Analytics](https://mental-health-predictor-2-iigc.onrender.com/)
-- **Backend API (Render):** https://mental-health-predictor-1-gtab.onrender.com (Swagger docs at `/docs`)
+Link : https://mental-health-predictor-2-iigc.onrender.com/
 
 ---
 
