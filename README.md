@@ -4,6 +4,11 @@ A full-stack machine learning web application that predicts a student's **Mental
 
 > **Disclaimer:** Built for informational and educational purposes only — this is not a clinical or medical assessment.
 
+## Live Deployment
+
+- **Frontend App:** [Mental Health Signal — Student Wellness Analytics](https://mental-health-predictor-2-iigc.onrender.com/)
+- **Backend API (Render):** https://mental-health-predictor-1-gtab.onrender.com (Swagger docs at `/docs`)
+
 ---
 
 ## Project Structure
@@ -185,4 +190,4 @@ By default, `script.js` points `API_BASE` to the deployed Render service (`https
 
 - **ML & Data:** Python 3.12.8, Pandas, NumPy, Scikit-Learn (`1.6.1`), Joblib, Matplotlib, Seaborn
 - **Backend:** FastAPI, Pydantic, Uvicorn (deployed on Render)
-- **Frontend:** Vanilla HTML5, CSS3, JavaScript (ES6+)
+- **Frontend:** Vanilla HTML5, CSS3, JavaScript (ES6+) (deployed on Render)
